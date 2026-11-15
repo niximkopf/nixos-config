@@ -5,20 +5,20 @@
     enable = true;
 
     settings = {
-      model = "llamacpp/qwen3.8-27b";
+      model = "llamacpp/qwen3.6-35b";
 
       providers.llamacpp = {
         name = "llama.cpp (lokal)";
         package = "@opencode/ai/providers/openai-compatible";
         settings.baseURL = "http://127.0.0.1:8080/v1";
 
-        models."qwen3.8-27b" = {
-          name = "Qwen3.8 27B (Q4_K_S)";
-          modelID = "/local_ai/Qwen3.8-27B-UD-Q4_K_S.gguf";
+        models."qwen3.6-35b" = {
+          name = "Qwen3.6 35B (Q8_K_XL)";
+          modelID = "/local_ai/qwen3.6/Qwen3.6-35B-A3B-UD-Q8_K_XL.gguf";
           capabilities.tools = true;
           limit = {
-            context = 32768;
-            output = 8192;
+            context = 131072;
+            output = 16384;
           };
         };
       };

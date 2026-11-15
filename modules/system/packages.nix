@@ -11,7 +11,6 @@
     lshw
     nix-tree
     nvd
-    qbittorrent
     xwayland-satellite
     amdgpu_top
     eza
@@ -47,12 +46,14 @@
 
     # ── Apps ──────────────────────────────────────────────────
     firefox
-    (discord.override { withVencord = true; })
+    #Defekt(discord.override { withVencord = true; })
+    vesktop
     nemo-with-extensions
     win2xcur
     localsend
-    prismlauncher
+    (prismlauncher.override{jdks = [jdk25 jdk21 jdk17 jdk8];})
     easyeffects
+    qbittorrent
 
     # ── Editor ────────────────────────────────────────────────
     saber
@@ -64,7 +65,6 @@
     vscode
 
     # ── Media ─────────────────────────────────────────────────
-    shortwave
     loupe
     mpv
     yt-dlp
