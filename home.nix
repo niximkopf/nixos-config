@@ -8,7 +8,7 @@
     ./modules/config/fastfetch
     ./modules/config/kitty.nix
     ./modules/config/gtk.nix
-    ./modules/config/opencode.nix
+    ./modules/config/opencode
   ];
 
   home = {
@@ -31,8 +31,6 @@
     "niri/config.kdl".source = ./modules/config/niri-config.kdl;
     "rmpc/config.ron".source = ./modules/config/rmpc/config.ron;
     "rmpc/theme.ron".source = ./modules/config/rmpc/theme.ron;
-    "gtk-3.0/gtk3-dark.css".source = ./assets/color-themes/gtk3-dark.css;
-    "gtk-3.0/nemo.css".source = ./assets/color-themes/nemo.css;
     "noctalia/conf.toml".source = ./modules/config/noctalia.toml;
     };
 

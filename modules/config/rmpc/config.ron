@@ -27,7 +27,7 @@
         sensitivity: 130,
         input: (
             method: Fifo,
-            source: "/tmp/mpd.fifo",
+            source: "/run/mpd/cava.fifo",
             sample_rate: 44100,
             channels: 2,
             sample_bits: 16,

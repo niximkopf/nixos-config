@@ -255,7 +255,7 @@ enabled = [
 
 [shell]
 app_icon_color = "primary"
-app_icon_colorize = true
+colorize_icons = true
 avatar_path = "/home/niximkopf/.nixos/assets/icons/emilia thuglife.jpeg"
 clipboard_history_max_entries = 50
 font_family = "Monocraft"
@@ -266,9 +266,9 @@ screen_time_enabled = true
     compact = true
     pinned = [
         "firefox",
-        "discord",
+        "vesktop",
         "steam",
-        "nemo",
+        "dev.noctalia.luciole",
         "LocalSend",
         "code",
         "anki",

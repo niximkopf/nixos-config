@@ -9,7 +9,7 @@
         music_directory = "/home/niximkopf/Music/Playlists";
         audio_output = [
           { type = "pipewire"; name = "PipeWire"; }
-          { type = "fifo"; name = "Cava FIFO"; path = "/tmp/mpd.fifo"; format = "44100:16:2"; }
+          { type = "fifo"; name = "Cava FIFO"; path = "/run/mpd/cava.fifo"; format = "44100:16:2"; }
         ];
       };
     };

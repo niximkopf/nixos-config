@@ -1,4 +1,4 @@
-{ pkgs, pkgs-stable, ... }:
+{ pkgs, inputs, ... }:
 
 {
   environment.systemPackages = with pkgs; [
@@ -24,15 +24,17 @@
     ncdu
     file
     lm_sensors
+    portaudio
+    smartmontools
 
     # ── Design ───────────────────────────────────────────────
     sddm-astronaut
     bibata-cursors
+    inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
     fastfetch
     cava
     lavat
     cmatrix
-    noctalia
     openrgb
     vial
     (pkgs.callPackage ../../pkgs/momoisay { })
@@ -46,9 +48,7 @@
 
     # ── Apps ──────────────────────────────────────────────────
     firefox
-    #Defekt(discord.override { withVencord = true; })
     vesktop
-    nemo-with-extensions
     win2xcur
     localsend
     (prismlauncher.override{jdks = [jdk25 jdk21 jdk17 jdk8];})

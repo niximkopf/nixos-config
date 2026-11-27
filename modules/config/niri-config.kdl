@@ -148,14 +148,6 @@ window-rule {
     clip-to-geometry true
 }
 
-window-rule {
-    match app-id="nemo"
-    opacity 0.8
-    background-effect {
-        blur true
-    }
-}
-
 layer-rule {
 	match namespace="^noctalia-backdrop"
 	place-within-backdrop true
@@ -180,7 +172,7 @@ binds {
     Mod+T { spawn "kitty" "-e" "btop"; }
     Mod+D { spawn "gnome-disks"; }
     Mod+C { spawn "code"; }
-    Mod+E { spawn "nemo"; }
+    Mod+E { spawn "luciole"; }
     Mod+M { spawn "kitty" "-e" "rmpc"; }
 
     Mod+Shift+S { screenshot; }

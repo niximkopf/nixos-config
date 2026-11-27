@@ -10,10 +10,28 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    noctalia = {
+      url = "github:noctalia-dev/noctalia";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
+    llama-cpp.url = "github:ggml-org/llama.cpp";
+    hermes-agent.url = "github:NousResearch/hermes-agent";
     nvf.url = "github:notashelf/nvf";
+    luciole.url = "github:noctalia-dev/luciole";
   };
 
-  outputs = inputs@{ self, nixpkgs, nixpkgs-stable, home-manager, nvf, ... }:
+  outputs = inputs@{ 
+    self, 
+    nixpkgs, 
+    nixpkgs-stable, 
+    home-manager, 
+    nvf, 
+    hermes-agent, 
+    llama-cpp, 
+    luciole, 
+    noctalia,
+    ... }:
   let
     pkgs-stable = import nixpkgs-stable {
       system = "x86_64-linux";
@@ -26,6 +44,9 @@
         hostPath
         home-manager.nixosModules.home-manager
         nvf.nixosModules.default
+        hermes-agent.nixosModules.default
+        luciole.nixosModules.default
+        noctalia.nixosModules.default
         {
           home-manager = {
             useGlobalPkgs   = true;

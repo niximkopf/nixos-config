@@ -15,7 +15,7 @@
         "$git_branch"
         "$git_status"
         "[](fg:color_green bg:color_blue)"
-        "$cmd_duration"
+        "$nix_shell"
         "[](fg:color_blue bg:color_purple)"
         "$time"
         "[](fg:color_purple)"

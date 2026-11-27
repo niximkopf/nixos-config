@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ pkgs, inputs, ... }:
 
 {
     programs = {
@@ -9,5 +9,6 @@
         niri.enable = true;
         gnome-disks.enable = true;
         coolercontrol.enable = true;
+        luciole.enable = true;
     };
 }

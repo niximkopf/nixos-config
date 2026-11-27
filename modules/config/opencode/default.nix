@@ -17,7 +17,7 @@
           modelID = "/local_ai/qwen3.6/Qwen3.6-35B-A3B-UD-Q8_K_XL.gguf";
           capabilities.tools = true;
           limit = {
-            context = 131072;
+            context = 65536;
             output = 16384;
           };
         };

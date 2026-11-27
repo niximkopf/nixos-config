@@ -22,6 +22,7 @@
     
     ../../modules/config/nvim.nix
     ../../modules/config/anki.nix
+    ../../modules/config/hermes
   ];
 
   networking = {
