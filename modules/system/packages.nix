@@ -24,7 +24,6 @@
     ncdu
     file
     lm_sensors
-    portaudio
     smartmontools
 
     # ── Design ───────────────────────────────────────────────
@@ -39,11 +38,13 @@
     vial
     (pkgs.callPackage ../../pkgs/momoisay { })
     kitty-themes
+    mpvpaper
 
     # ── Programming ───────────────────────────────────────────
     python3
     gcc
     gnumake
+    cmake
     quickshell
 
     # ── Apps ──────────────────────────────────────────────────
@@ -54,6 +55,10 @@
     (prismlauncher.override{jdks = [jdk25 jdk21 jdk17 jdk8];})
     easyeffects
     qbittorrent
+
+    # ── Ai Tools ──────────────────────────────────────────────
+    (pkgs.callPackage ./strata.nix {})
+    portaudio
 
     # ── Editor ────────────────────────────────────────────────
     saber
