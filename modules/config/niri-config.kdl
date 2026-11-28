@@ -170,7 +170,7 @@ binds {
 
     Mod+Return { spawn "kitty" "-e" "zsh" "-c" "fastfetch; exec zsh"; }
     Mod+T { spawn "kitty" "-e" "btop"; }
-    Mod+D { spawn "gnome-disks"; }
+    Mod+D { spawn "kitty" "-e" "ncdu"; }
     Mod+C { spawn "code"; }
     Mod+E { spawn "luciole"; }
     Mod+M { spawn "kitty" "-e" "rmpc"; }

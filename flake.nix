@@ -16,7 +16,6 @@
     };
 
     llama-cpp.url = "github:ggml-org/llama.cpp";
-    hermes-agent.url = "github:NousResearch/hermes-agent";
     nvf.url = "github:notashelf/nvf";
     luciole.url = "github:noctalia-dev/luciole";
   };
@@ -27,7 +26,6 @@
     nixpkgs-stable, 
     home-manager, 
     nvf, 
-    hermes-agent, 
     llama-cpp, 
     luciole, 
     noctalia,
@@ -44,7 +42,6 @@
         hostPath
         home-manager.nixosModules.home-manager
         nvf.nixosModules.default
-        hermes-agent.nixosModules.default
         luciole.nixosModules.default
         noctalia.nixosModules.default
         {

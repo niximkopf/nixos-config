@@ -7,7 +7,6 @@
         nix-ld.enable = true;
         dconf.enable = true;
         niri.enable = true;
-        gnome-disks.enable = true;
         coolercontrol.enable = true;
         luciole.enable = true;
     };

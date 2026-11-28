@@ -57,8 +57,7 @@
     qbittorrent
 
     # ── Ai Tools ──────────────────────────────────────────────
-    (pkgs.callPackage ./strata.nix {})
-    portaudio
+    (pkgs.callPackage ../services/strata.nix {})
 
     # ── Editor ────────────────────────────────────────────────
     saber

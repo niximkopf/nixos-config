@@ -1,4 +1,4 @@
-{ pkgs, inputs, ... }:
+{ pkgs, inputs, lib, ... }:
 
 {
   services.llama-cpp = {
@@ -18,5 +18,9 @@
       jinja = true;
       flash-attn = "on";
     };
+  };
+  systemd.services.llama-cpp = {
+    wantedBy = lib.mkForce [ ];
+    restartIfChanged = false;
   };
 }
