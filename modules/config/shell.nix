@@ -14,6 +14,7 @@
       cat     = "bat";
       cd      = "z";
       rebuild = "sudo nixos-rebuild switch --flake ~/.nixos";
+      update  = "nix flake update";
       cleanup = "sudo nix-collect-garbage -d";
       gs      = "git status";
       gp      = "git push";
