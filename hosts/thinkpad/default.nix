@@ -12,7 +12,6 @@
     ../../modules/system/user.nix
     ../../modules/system/fonts.nix
 
-    ../../modules/services/asus.nix
     ../../modules/services/sddm.nix
     ../../modules/services/audio.nix
     ../../modules/services/programs.nix
