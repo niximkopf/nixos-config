@@ -11,6 +11,7 @@
     ../../modules/system/timezone.nix
     ../../modules/system/user.nix
     ../../modules/system/fonts.nix
+    ../../modules/services/tailscale.nix
 
     ../../modules/services/asus.nix
     ../../modules/services/sddm.nix

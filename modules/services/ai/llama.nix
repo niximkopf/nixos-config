@@ -5,11 +5,11 @@
     enable = true;
     package = inputs.llama-cpp.packages.${pkgs.stdenv.hostPlatform.system}.vulkan;
     settings = {
-      model = "/local_ai/inkling-2-mini/Inkling-2-Mini-UD-Q8_K_XL.gguf";
+      model = "/local_ai/flint/flint-Q8_0.gguf";
       host = "0.0.0.0";
       port = 8080;
-      #fit = "on";
-      n-cpu-moe = 20;
+      fit = "on";
+      #n-cpu-moe = 30;
       ctx-size = 65536;
       cache-type-k = "q8_0";
       cache-type-v = "q8_0";

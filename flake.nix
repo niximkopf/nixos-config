@@ -58,7 +58,7 @@
   {
     nixosConfigurations = {
       nix-btw = mkHost ./hosts/desktop;
-      rog-strix  = mkHost ./hosts/laptop;
+      rog-strix  = mkHost ./hosts/rog-strix;
       tpad490 = mkHost ./hosts/thinkpad;
     };
   };

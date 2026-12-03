@@ -18,9 +18,12 @@
     ../../modules/services/programs.nix
     ../../modules/services/docker.nix
     ../../modules/services/vm.nix
+    ../../modules/services/tailscale.nix
 
     ../../modules/services/ai/llama.nix
     ../../modules/services/ai/strata.nix
+    ../../modules/services/ai/speech.nix
+    ../../pkgs/speechcpp
     
     ../../modules/config/nvim.nix
     ../../modules/config/anki.nix
@@ -31,6 +34,7 @@
     networkmanager.enable = true;
     firewall = {
       enable          = true;
+      trustedInterfaces = [ "tailscale0" ];
       allowedTCPPorts = [ 53317 8080 ];
       allowedUDPPorts = [ 53317 ];
     };

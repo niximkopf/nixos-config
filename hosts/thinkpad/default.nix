@@ -16,6 +16,7 @@
     ../../modules/services/sddm.nix
     ../../modules/services/audio.nix
     ../../modules/services/programs.nix
+    ../../modules/services/tailscale.nix
     
     ../../modules/config/nvim.nix
   ];

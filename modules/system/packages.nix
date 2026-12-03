@@ -56,9 +56,6 @@
     easyeffects
     qbittorrent
 
-    # ── Ai Tools ──────────────────────────────────────────────
-    #(pkgs.callPackage ../services/strata.nix {})
-
     # ── Editor ────────────────────────────────────────────────
     saber
     gnome-text-editor
@@ -67,6 +64,7 @@
     blender
     obs-studio
     vscode
+    obsidian
 
     # ── Media ─────────────────────────────────────────────────
     loupe
