@@ -42,7 +42,7 @@
   
   swapDevices = [{
     device = "/var/lib/swapfile";
-    size = 32*1024; # 16 GiB
+    size = 32*1024;
   }];
   zramSwap.enable = true;
 
