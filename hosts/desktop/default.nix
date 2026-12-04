@@ -19,6 +19,7 @@
     ../../modules/services/docker.nix
     ../../modules/services/vm.nix
     ../../modules/services/tailscale.nix
+    ../../modules/services/ssh.nix
 
     ../../modules/services/ai/llama.nix
     ../../modules/services/ai/strata.nix
