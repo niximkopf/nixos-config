@@ -39,6 +39,12 @@
       allowedUDPPorts = [ 53317 ];
     };
   };
+  
+  swapDevices = [{
+    device = "/var/lib/swapfile";
+    size = 32*1024; # 16 GiB
+  }];
+  zramSwap.enable = true;
 
   services = {
     xserver = {
