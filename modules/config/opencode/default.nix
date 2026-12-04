@@ -14,7 +14,7 @@
 
         models."flint" = {
           name = "flint";
-          modelID = "file:///local_ai/flint/flint-Q8_0.gguf";
+          modelID = "/local_ai/flint/flint-Q8_0.gguf";
           capabilities.tools = true;
           limit = {
             context = 65536;
@@ -26,7 +26,7 @@
       providers.strata = {
         name = "strata";
         package = "@opencode/ai/providers/openai-compatible";
-        settings.baseURL = "http://127.0.0.1:18500/v1";
+        settings.baseURL = "http://100.87.111.64:18500/v1";
 
         models."Qwen3.8 Flash-Next" = {
           name = "Qwen3.8 Flash-Next";

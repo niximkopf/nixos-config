@@ -10,13 +10,17 @@ in
 {
   environment.localBinInPath = true;
 
-  systemd.services.strata = {
-    description = "strata-server";
+  systemd.services.qwen = {
+    description = "qwen-server";
     wantedBy = lib.mkForce [ ];
     after = [ "network.target" ];
     restartIfChanged = false;
 
-    conflicts = [ "llama-cpp.service" ];
+    conflicts = [ 
+      "llama-cpp.service" 
+      "hy4.service" 
+      "inkling.service" 
+      ];
 
     serviceConfig = {
       Type = "oneshot";
@@ -29,6 +33,80 @@ in
         "launch"
         "--model-path"
         qwen
+        "--context 128k"
+        "--access lan"
+        "--no-api-key"
+        "--port 18500"
+        "--restart"
+        "--yes"
+        "--no-tui"
+      ];
+
+      ExecStop = "${strataBin} launch --stop";
+    };
+  };
+
+  systemd.services.hy4 = {
+    description = "hy4-server";
+    wantedBy = lib.mkForce [ ];
+    after = [ "network.target" ];
+    restartIfChanged = false;
+
+    conflicts = [ 
+      "llama-cpp.service" 
+      "qwen.service" 
+      "inkling.service" 
+      ];
+
+    serviceConfig = {
+      Type = "oneshot";
+      RemainAfterExit = true;
+      User = "niximkopf";
+      TimeoutStartSec = "15min";
+
+      ExecStart = lib.concatStringsSep " " [
+        strataBin
+        "launch"
+        "--model-path"
+        hy4
+        "--context 128k"
+        "--access lan"
+        "--no-api-key"
+        "--port 18500"
+        "--restart"
+        "--yes"
+        "--no-tui"
+        "--family hy4-flash"
+        "--model SQ-64"
+      ];
+
+      ExecStop = "${strataBin} launch --stop";
+    };
+  };
+
+  systemd.services.qwen = {
+    description = "qwen-server";
+    wantedBy = lib.mkForce [ ];
+    after = [ "network.target" ];
+    restartIfChanged = false;
+
+    conflicts = [ 
+      "llama-cpp.service" 
+      "hy4.service" 
+      "qwen.service" 
+      ];
+
+    serviceConfig = {
+      Type = "oneshot";
+      RemainAfterExit = true;
+      User = "niximkopf";
+      TimeoutStartSec = "15min";
+
+      ExecStart = lib.concatStringsSep " " [
+        strataBin
+        "launch"
+        "--model-path"
+        inkling
         "--context 128k"
         "--access lan"
         "--no-api-key"
