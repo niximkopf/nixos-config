@@ -120,17 +120,14 @@ layout {
     // Top and bottom struts will simply add outer gaps in addition to the area occupied by
     // layer-shell panels and regular gaps.
     struts {
-        // left 64
-        // right 64
+        //left 64
+        //right -64
         // top 64
         // bottom 64
     }
 }
 
 spawn-at-startup "noctalia"
-
-// To run a shell command (with variables, pipes, etc.), use spawn-sh-at-startup:
-// spawn-sh-at-startup "qs -c ~/source/qs/MyAwesomeShell"
 
 hotkey-overlay {
     skip-at-startup
@@ -171,7 +168,7 @@ binds {
     Mod+Return { spawn "kitty" "-e" "zsh" "-c" "fastfetch; exec zsh"; }
     Mod+T { spawn "kitty" "-e" "btop"; }
     Mod+D { spawn "kitty" "-e" "ncdu"; }
-    Mod+C { spawn "code"; }
+    Mod+C { spawn "kitty" "-e" "nvim"; }
     Mod+E { spawn "luciole"; }
     Mod+M { spawn "kitty" "-e" "rmpc"; }
     Mod+G { spawn "kitty" "-e" "gitui"; }

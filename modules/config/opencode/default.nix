@@ -5,16 +5,16 @@
     enable = true;
 
     settings = {
-      model = "llamacpp/Qwen3.6 35B A3B";
+      model = "llamacpp/flint";
 
       providers.llamacpp = {
         name = "llama.cpp";
         package = "@opencode/ai/providers/openai-compatible";
         settings.baseURL = "http://100.87.111.64:8080/v1";
 
-        models."Qwen3.6 35B A3B" = {
-          name = "Qwen3.6 35B A3B";
-          modelID = "/local_ai/qwen3.6/Qwen3.6-35B-A3B-UD-Q8_K_XL.gguf";
+        models."flint" = {
+          name = "flint";
+          modelID = "file:///local_ai/flint/flint-Q8_0.gguf";
           capabilities.tools = true;
           limit = {
             context = 65536;
