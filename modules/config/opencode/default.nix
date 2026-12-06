@@ -5,16 +5,16 @@
     enable = true;
 
     settings = {
-      model = "llamacpp/flint";
+      model = "llamacpp/qwn4";
 
       providers.llamacpp = {
         name = "llama.cpp";
         package = "@opencode/ai/providers/openai-compatible";
         settings.baseURL = "http://100.87.111.64:8080/v1";
 
-        models."flint" = {
-          name = "flint";
-          modelID = "/local_ai/flint/flint-Q8_0.gguf";
+        models."qwen4" = {
+          name = "qwen4";
+          modelID = "/local_ai/qwen4-35b-a3b/Qwen4-35B-A3B-Q8_0-00001-of-00002.gguf";
           capabilities.tools = true;
           limit = {
             context = 65536;
@@ -28,9 +28,9 @@
         package = "@opencode/ai/providers/openai-compatible";
         settings.baseURL = "http://100.87.111.64:18500/v1";
 
-        models."Qwen3.8 Flash-Next" = {
-          name = "Qwen3.8 Flash-Next";
-          modelID = "/local_ai/qwen3.8-Flash-Next/Qwen3.8-Flash-Next-UD-IQ4_XS-00001-of-00004.gguf";
+        models."flagship" = {
+          name = "flagship";
+          modelID = "/local_ai/";
           capabilities.tools = true;
           limit = {
             context = 131072;

@@ -84,8 +84,8 @@ in
     };
   };
 
-  systemd.services.qwen = {
-    description = "qwen-server";
+  systemd.services.inkling = {
+    description = "inkling-server";
     wantedBy = lib.mkForce [ ];
     after = [ "network.target" ];
     restartIfChanged = false;

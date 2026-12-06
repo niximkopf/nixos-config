@@ -25,6 +25,7 @@
     file
     lm_sensors
     smartmontools
+    huggingface-cli
 
     # ── Design ───────────────────────────────────────────────
     sddm-astronaut
