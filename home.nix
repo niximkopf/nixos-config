@@ -8,7 +8,9 @@
     ./modules/config/fastfetch
     ./modules/config/kitty.nix
     ./modules/config/gtk.nix
-    ./modules/config/opencode
+
+    ./modules/config/agents/opencode.nix
+    ./modules/config/agents/hermes.nix
   ];
 
   home = {

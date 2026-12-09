@@ -3,9 +3,9 @@
 let
   strataBin = "/home/niximkopf/.local/bin/strata";
 
-  qwen    = "/local_ai/qwen3.8-Flash-Next/Qwen3.8-Flash-Next-UD-IQ4_XS-00001-of-00004.gguf";
+  qwen    = "/local_ai/qwen4-35b-a3b/Q3/Qwen4-35B-A3B-GSQ-RCO-IQ3_XXS-00001-of-00002.gguf";
   hy4     = "/local_ai/hy4-flash/Hy4-Flash-SQ-64.strata";
-  inkling = "/local_ai/inkling-2-mini/Inkling-2-Mini-SQv2-20.strata";
+  inkling = "/local_ai/inkling-2-mini/Inkling-2-Mini-SQ-10.strata";
 in
 {
   environment.localBinInPath = true;

@@ -18,6 +18,7 @@
     llama-cpp.url = "github:ggml-org/llama.cpp";
     nvf.url = "github:notashelf/nvf";
     luciole.url = "github:noctalia-dev/luciole";
+    hermes-agent.url = "github:NousResearch/hermes-agent";
   };
 
   outputs = inputs@{ 
@@ -29,6 +30,7 @@
     llama-cpp, 
     luciole, 
     noctalia,
+    hermes-agent, 
     ... }:
   let
     pkgs-stable = import nixpkgs-stable {
@@ -44,6 +46,7 @@
         nvf.nixosModules.default
         luciole.nixosModules.default
         noctalia.nixosModules.default
+        hermes-agent.nixosModules.default
         {
           home-manager = {
             useGlobalPkgs   = true;
