@@ -59,6 +59,8 @@
     };
   in
   {
+    devShells.x86_64-linux.riko = import ./devShells/riko.nix { inherit nixpkgs; };
+
     nixosConfigurations = {
       nix-btw = mkHost ./hosts/desktop;
       rog-strix  = mkHost ./hosts/rog-strix;
