@@ -15,6 +15,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    umbriel.url = "github:noctalia-dev/umbriel";
     llama-cpp.url = "github:ggml-org/llama.cpp";
     nvf.url = "github:notashelf/nvf";
     luciole.url = "github:noctalia-dev/luciole";
@@ -59,7 +60,7 @@
     };
   in
   {
-    devShells.x86_64-linux.riko = import ./devShells/riko.nix { inherit nixpkgs; };
+    devShells.x86_64-linux.riko = import ./modules/devShells/riko.nix { inherit nixpkgs; };
 
     nixosConfigurations = {
       nix-btw = mkHost ./hosts/desktop;

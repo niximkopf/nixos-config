@@ -3,8 +3,8 @@
     "logo": {
       	"padding": {
     	  "top": 1,
-          "left": 1,
-          "right": 3
+          "left": 0,
+          "right": 2
       	}
     },
     "display": {
@@ -12,7 +12,11 @@
     },
     "modules": [
         "break",
-         {
+        "break",
+        "break",
+        "break",
+        "break",
+        {
             "type": "os",
             "key": " ┌ OS",
             "keyColor": "31",

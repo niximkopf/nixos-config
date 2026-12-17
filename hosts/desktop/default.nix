@@ -26,6 +26,7 @@
     ../../modules/services/ai/speech.nix
     ../../pkgs/speechcpp
     
+    ../../modules/config/git.nix
     ../../modules/config/nvim.nix
     ../../modules/config/anki.nix
 

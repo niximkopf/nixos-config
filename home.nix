@@ -3,7 +3,6 @@
 {
   imports = [
     ./modules/config/shell.nix
-    ./modules/config/git.nix
     ./modules/config/starship.nix
     ./modules/config/fastfetch
     ./modules/config/kitty.nix
